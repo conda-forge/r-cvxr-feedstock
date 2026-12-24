@@ -3,7 +3,7 @@
 
 package:
   name: r-cvxr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1df25273193d12c31519df33c0dbb1c602d67e038db33ba71d42249c704050d5
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
